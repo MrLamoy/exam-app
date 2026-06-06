@@ -1,0 +1,15 @@
+{
+    "name": "junel/php-exam",
+    "autoload": {
+        "psr-4": {
+            "Junel\\PhpExam\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "juneljubay1999",
+            "email": "juneljubay1999@gmail.com"
+        }
+    ],
+    "require": {}
+}
